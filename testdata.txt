@@ -1,0 +1,25 @@
+TEST PHISHING LINKS
+
+http://paypal.com.login-verification.test/secure
+http://google.com.account-security.test/verify
+http://amazon.in.payment-update.test/login
+http://sbi.co.in.netbanking-verify.test/session
+http://microsoft.com.password-reset.test/account
+http://facebook.com.identity-check.test/confirm
+http://instagram.com.account-warning.test/verify
+http://apple.com.icloud-security.test/login
+http://netflix.com.billing-update.test/payment
+http://phonepe.com.wallet-verification.test/secure
+
+TEST LEGITIMATE LINKS
+
+https://www.google.com
+https://www.microsoft.com
+https://www.wikipedia.org
+https://www.amazon.in
+https://www.github.com
+https://www.python.org
+https://www.kerala.gov.in
+https://www.nasa.gov
+https://www.mozilla.org
+https://www.saffronart.com
